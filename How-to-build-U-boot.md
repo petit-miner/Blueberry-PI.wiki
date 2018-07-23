@@ -14,3 +14,6 @@ After building you should see the file:
 `u-boot-sunxi-with-spl.bin`
 
 Gratulations! You succesfully build u-boot for the V3s.
+***
+
+***
