@@ -1,5 +1,5 @@
 Clone my u-boot repository:
-`git clone https://github.com/petit-miner/u-boot.git -b v3s-current`
+`git clone https://github.com/petit-miner/u-boot.git -b v3s-current` <br>
 Enter the new folder called u-boot:
 `cd u-boot`
 Configure u-boot:
