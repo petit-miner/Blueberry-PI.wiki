@@ -1,16 +1,16 @@
 Welcome to the Blueberry-PI wiki!
 
-This wiki is intended to be used to completely build your own image for the Blueberry PI.
-Since the Allwinner V3s has only 64Mb of RAM, it is very smart to customize your image to fit your needs.
-To build your own image you will need a running Ubuntu / Debian (or other distros).
-To build the image you will need to complete these steps:
-
+This wiki is intended to be used to completely build your own image for the Blueberry PI.<br>
+Since the Allwinner V3s has only 64Mb of RAM, it is very smart to customize your image to fit your needs.<br>
+To build your own image you will need a running Ubuntu / Debian (or other distros).<br>
+To build the image you will need to complete these steps:<br>
+<br>
 1. U-boot mainline or U-boot with VGA LCD support
 2. Kernel
 3. Buildroot
 4. Imagepacker
 
 
-I also created a prebuilt image to easily get started with your Blueberry PI.
+I also created a prebuilt image to easily get started with your Blueberry PI.<br>
 You can download this image here.
  
