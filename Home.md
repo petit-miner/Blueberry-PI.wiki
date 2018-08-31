@@ -10,7 +10,8 @@ To build the image you will need to complete these steps:<br>
 3. Buildroot
 4. Imagepacker
 
-
+This is the first time I wrote a tutorial, so if you spot a mistake just send me an email to let me know.<br>
+<br>
 I also created a prebuilt image to easily get started with your Blueberry PI.<br>
-You can download this image here.
+You can download this image here.(work in progress)
  
