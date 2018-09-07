@@ -5,10 +5,11 @@ Since the Allwinner V3s has only 64Mb of RAM, it is very smart to customize your
 To build your own image you will need a running Ubuntu / Debian (or other distros).<br>
 To build the image you will need to complete these steps:<br>
 <br>
-1. U-boot mainline or U-boot with VGA LCD support
-2. Kernel
-3. Buildroot
-4. Imagepacker
+1. Install a cross compiler toolchain and all needed packages
+2. U-boot mainline or U-boot with VGA LCD support
+3. Kernel
+4. Buildroot
+5. Imagepacker
 
 This is the first time I wrote a tutorial, so if you spot a mistake just send me an email to let me know.<br>
 <br>
@@ -22,6 +23,8 @@ I2C0 (PB6, PB7)<br>
 I2C1 (PE21, PE22)<br>
 SPI0 (PC0, PC1, PC2, PC3)<br>
 MMC0 and MMC1 (RTL8723BS), USB, Ethernet and audio.<br>
+Password for root: root <br>
+please change this password immediately!
 
 
 
