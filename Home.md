@@ -14,7 +14,7 @@ To build the image you will need to complete these steps:<br>
 This is the first time I wrote a tutorial, so if you spot a mistake just send me an email to let me know.<br>
 <br>
 I also created a prebuilt image to easily get started with your Blueberry PI.<br>
-You can download this image [here](https://drive.google.com/drive/folders/1GIm1OjY2lM_PxxdrHHVd2gWKwr01NvFa?usp=sharing)<br>
+You can download this image [here](https://drive.google.com/open?id=1GIm1OjY2lM_PxxdrHHVd2gWKwr01NvFa)<br>
 This image comes with the new 4.18 kernel and mainline U-boot.<br>
 Following interfaces are enabled in this image:<br>
 Uart0 (PB8, PB9)<br>
